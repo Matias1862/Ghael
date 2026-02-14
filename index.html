@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💖 Pregunta importante</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PANTALLA 1 -->
+<section id="screen1" class="screen active">
+  <h1>¿Me amas? 💘</h1>
+  <div class="buttons">
+    <button id="yesBtn" onclick="goToQuestions()">Sí 💕</button>
+    <button id="noBtn">No 💀</button>
+  </div>
+</section>
+
+<!-- PANTALLA 2 -->
+<section id="screen2" class="screen">
+  <h2>¿En serio? 😳</h2>
+
+  <div class="question">
+    <p>¿Cuál es mi juego favorito?</p>
+    <button onclick="check(1,false)">Geometry Dash</button>
+    <button onclick="check(1,true)">Hax</button>
+    <button onclick="check(1,false)">Clash Royale</button>
+  </div>
+
+  <div class="question hidden" id="q2">
+    <p>¿Cuántas veces me engañaste?</p>
+    <button onclick="check(2,false)">1</button>
+    <button onclick="check(2,false)">3</button>
+    <button onclick="check(2,true)">6</button>
+    <button onclick="check(2,false)">Todas las anteriores😒</button>
+  </div>
+
+  <div class="question hidden" id="q3">
+    <p>¿que es lo que mas te gustaria hacer juntos?</p>
+    <button onclick="check(3,true)">responde en whatsapp</button> 
+    
+  </div>
+
+  <div class="question hidden" id="q4">
+    <p>¿si tuvieras que besar a tu ex para salvar mi vida, lo harias?</p>
+    <button onclick="check(4,true)">No🥺</button>
+    <button onclick="check(4,true)">Si🥺</button>
+  </div>
+
+  <div class="question hidden" id="q5">
+    <p>¿Cuál es mi color favorito?</p>
+    <button onclick="check(false)">azul</button>
+    <button onclick="check(false)">verde</button>
+    <button onclick="finish(true)">Celeste</button>
+  </div>
+
+</section>
+
+<!-- PANTALLA 3 -->
+<section id="screen3" class="screen">
+  <h1 class="love-title">Aww 🥹💖</h1>
+<h2 class="love-sub">Respondíste todo bien</h2>
+<p class="love-text">
+  TE AMO MUCHOOO ERES EL AMOR DE MI VIDA HAY QUE ESTAR JUNTOS PARA SIEMPRE💗💗💗.
+</p>
+</section>
+
+<script src="script.js"></script>
+<div class="hearts"></div>
+</body>
+</html>
